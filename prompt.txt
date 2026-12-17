@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Two Hours Late One Perfect Excuse]
+Builder, JANGAN bundle/submit. Slug: u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3. Verifikasi API competition brief/gate, requirements, entry-fee, quota(0; berbayar/sosial→stop), leaderboard.
+6+ draf berbeda, rank-drafts.py, terkuat+paling beda klaster, craft detail/twist/tanpa klise.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/twohours-e1-<rand4>-kitdl, init ~/workspace/makefun/twohours-e1-<rand4>. Flag→karantina rebuild nol.
+main.py stdlib entry.txt exact $MAKEFUN_OUTPUT_DIR. Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug, prompt.txt, repo baru, gh-flow push/about/verify, guard PASS.
+Handoff lengkap.
